@@ -1,0 +1,162 @@
+*{
+  padding: 0%;
+  margin: 0%;
+}
+.head{
+ padding-bottom: 10px;
+}
+.discount{
+  background-color:#E1FAC0;
+  padding: 15px;
+}
+.discount p{
+
+  text-align: center;
+
+}
+.logo{
+  display: flex;
+  padding: 15px;
+}
+.anchor{
+  width: 70%;
+}
+.lo{
+  width: 30%;
+}
+a{
+  text-decoration: none;
+  color: black;
+  margin-left: 25px;
+ 
+  font-size: small;
+
+}
+.loogo{
+  padding: 35px;
+}
+.loogo h1{
+  margin-left: 74px;
+}
+.verdent_main{
+  display: flex;
+}
+ 
+.verdent_sec{
+  display: block;
+
+}
+.main_pic{
+ 
+ 
+}
+.cha{
+  display: flex;
+  background-color: black;
+  height: 20%;
+  margin-top: -4px;
+  padding: 42px;
+ 
+}
+.cha p{
+  color: white;
+  font-size: larger;
+  margin-top: 45px;
+}
+.cha h2{
+  color: white;
+  margin-top: 46px;
+margin-left: 100px;
+  font-size: medium;
+  
+}
+.New_arrival{
+  display: block;
+}
+.New_arrival h2{
+  padding: 50px;
+}
+.Arrival{
+  display: flex;
+ padding-bottom: 15px;
+}
+.Arrival img{
+margin-left:  50px;
+}
+.Arrival p{
+margin-left:  53px;
+font-weight: bolder;
+
+}
+.category{
+  background-color: #405747;
+  padding: 35px;
+  border-bottom: 1px solid white;
+}
+.category h3{
+  color: white;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 35px;
+  
+  
+  
+}
+.category p{
+  color: white;
+  margin-top: 2px;
+}
+.cat{
+  display: flex;
+
+  
+}
+.cat_1{
+  width: 70%;
+}
+.cat_2{
+  width: 30%;
+}
+.cat_1 h3{
+  background-color:#405747;
+  padding: 51.7PX;
+  color: white;
+  text-align: center;
+  font-weight: lighter;
+  border-bottom: 1px solid white;
+}
+.cat_2 img{
+  width: 76pxt;
+  height: 376px;
+}
+.Subscribtion{
+  display: flex;
+  padding: 35px;
+
+}
+.sub_1{
+  width: 50%;
+}
+.sub_2{
+  display: flex;
+}
+.front-pic{
+  position: relative;
+  top: 85px;
+  left: 160px;
+ 
+}  
+.front-pic:hover{
+  transform: scale(1);
+  position: relative;
+  top: 5px;
+  transition: 2s;
+}
+.sub_1 h4{
+  font-size: 30px;
+ font-weight: lighter;
+ padding-bottom: 20px;
+}
+.sub_1 p{
+  font-size: larger;
+  font-weight: lighter;
+}
